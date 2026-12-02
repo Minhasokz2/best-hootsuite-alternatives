@@ -151,6 +151,7 @@ Specialists for a single network.
 | [Taplio](https://taplio.com) | LinkedIn | AI post ideas, scheduling and LinkedIn analytics. |
 | [TweetDeck / X Pro](https://pro.x.com) | X (Twitter) | Real-time column view and native scheduling. |
 | [YouTube Studio](https://studio.youtube.com) | YouTube | Native uploads, scheduling and analytics. |
+| [SocialQ](https://socialq.richexplorer.com/) | Instagram | Desktop app that schedules Reels, photos and carousels from a Google Drive folder, incl. trial reels. |
 
 ## 🧠 Open Source & Self-Hosted
 
