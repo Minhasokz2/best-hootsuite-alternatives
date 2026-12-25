@@ -96,6 +96,7 @@ Focused tools for planning calendars and getting posts out the door.
 | [Publer](https://publer.io) | Small teams | Affordable scheduling with recycling and a link-in-bio. |
 | [Meta Business Suite](https://business.facebook.com) | Facebook & Instagram only | Free native scheduling for Meta platforms. |
 | [Canva](https://www.canva.com) | Design-first teams | Design and schedule posts from the same editor. |
+| [Sofia](https://www.sofia-post.com/en) | Local businesses | Draft posts from saved photos and schedule them across networks in one calendar. |
 
 ## 🤖 AI, Automation & Evergreen Content
 
